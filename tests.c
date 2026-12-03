@@ -4,6 +4,7 @@
 int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vagas);
 int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]);
 int matricularIntegrante(int id_atividade, int id_integrante);
+int excluirAtividade(int id_atividade);
 
 MU_TEST(teste_registrarAtividade){
     mu_assert(
@@ -12,12 +13,12 @@ MU_TEST(teste_registrarAtividade){
     );
 
     mu_assert(
-        registarAtividade("Atendente", "volei", "Aulas de volei com o professor fulano", 25)==0,
+        registarAtividade("Atendente", "volei", "Aulas de volei com o professor fulano", 25)==1,
         "Erro no registro de atividade"
     );
 
     mu_assert(
-        registarAtividade("Gerente", "volei", "Aulas de volei com o professor fulano", 0)==0,
+        registarAtividade("Gerente", "volei", "Aulas de volei com o professor fulano", 0)==1,
         "Erro no registro de atividade"
     );
 }
@@ -29,22 +30,22 @@ MU_TEST(teste_registrarIntegrante){
     );
 
     mu_assert(
-        registrarIntegrante("", "11111111111", "kelvin@gmail.com", "02/12/2026")==0,
+        registrarIntegrante("", "11111111111", "kelvin@gmail.com", "02/12/2026")==1,
         "Erro no registro de integrante"
     );
 
     mu_assert(
-        registrarIntegrante("Kelvin", "111111111111", "kelvin@gmail.com", "02/12/2026")==0,
+        registrarIntegrante("Kelvin", "111111111111", "kelvin@gmail.com", "02/12/2026")==1,
         "Erro no registro de integrante"
     );
 
     mu_assert(
-        registrarIntegrante("Kelvin", "11111111111", "k@e.com", "02/12/2026")==0,
+        registrarIntegrante("Kelvin", "11111111111", "k@e.com", "02/12/2026")==1,
         "Erro no registro de integrante"
     );
 
     mu_assert(
-        registrarIntegrante("Kelvin", "11111111111", "kelvin@gmail.com", "02/12/20026")==0,
+        registrarIntegrante("Kelvin", "11111111111", "kelvin@gmail.com", "02/12/226")==1,
         "Erro no registro de integrante"
     );
 }
@@ -56,13 +57,25 @@ MU_TEST(teste_matricularIntegrante){
     );
 
     mu_assert(
-        matricularIntegrante(0, 5)==0,
+        matricularIntegrante(0, 5)==1,
         "Erro na matrícula de integrante"
     );
 
     mu_assert(
-        matricularIntegrante(5, 0)==0,
+        matricularIntegrante(5, 0)==1,
         "Erro na matrícula de integrante"
+    );
+}
+
+MU_TEST(teste_excluirAtividade){
+    mu_assert(
+        excluirAtividade(10)==0,
+        "Erro na exclusão de atividade"
+    );
+
+    mu_assert(
+        excluirAtividade(0)==1,
+        "Erro na exclusão de atividade"
     );
 }
 
@@ -70,6 +83,7 @@ MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_registrarAtividade);
     MU_RUN_TEST(teste_registrarIntegrante);
     MU_RUN_TEST(teste_matricularIntegrante);
+    MU_RUN_TEST(teste_excluirAtividade);
 }
 
 int main (){

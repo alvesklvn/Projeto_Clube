@@ -40,3 +40,11 @@ int matricularIntegrante(int id_atividade, int id_integrante) {
 
     return 0;
 }
+
+int excluirAtividade(int id_atividade){
+    if (id_atividade <= 0){
+        return 1;
+    }
+
+    return 0;
+}
