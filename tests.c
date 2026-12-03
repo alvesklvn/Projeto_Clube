@@ -2,7 +2,7 @@
 #include "minunit.h"
 
 int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vagas);
-int registrarIntegrante(char nome[50], int cpf, char email[50], char data_registro[50]);
+int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]);
 
 MU_TEST(teste_registrarAtividade){
     mu_assert(
@@ -21,8 +21,36 @@ MU_TEST(teste_registrarAtividade){
     );
 }
 
+MU_TEST(teste_registrarIntegrante){
+    mu_assert(
+        registrarIntegrante("Kelvin", "11111111111", "kelvin@gmail.com", "02/12/2026")==0,
+        "Erro no registro de integrante"
+    );
+
+    mu_assert(
+        registrarIntegrante("", "11111111111", "kelvin@gmail.com", "02/12/2026")==0,
+        "Erro no registro de integrante"
+    );
+
+    mu_assert(
+        registrarIntegrante("Kelvin", "111111111111", "kelvin@gmail.com", "02/12/2026")==0,
+        "Erro no registro de integrante"
+    );
+
+    mu_assert(
+        registrarIntegrante("Kelvin", "11111111111", "k@e.com", "02/12/2026")==0,
+        "Erro no registro de integrante"
+    );
+
+    mu_assert(
+        registrarIntegrante("Kelvin", "11111111111", "kelvin@gmail.com", "02/12/20026")==0,
+        "Erro no registro de integrante"
+    );
+}
+
 MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_registrarAtividade);
+    MU_RUN_TEST(teste_registrarIntegrante);
 }
 
 int main (){

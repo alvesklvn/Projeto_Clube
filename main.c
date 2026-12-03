@@ -12,3 +12,23 @@ int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vag
 
     return 0;
 }
+
+int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]) {
+    if (strlen(nome) < 1) {
+        return 1;
+    }
+
+    if (strlen(cpf) > 11 || strlen(cpf) < 11) {
+        return 1;
+    }
+
+    if (strlen(email) < 8) {
+        return 1;
+    }
+
+    if (strlen(data_registro) < 10){
+        return 1;
+    }
+
+    return 0;
+}
