@@ -7,6 +7,7 @@ int matricularIntegrante(int id_atividade, int id_integrante);
 int excluirAtividade(char cargo[50], int id_atividade);
 int desmatricularIntegrante(int id_matricula);
 int atualizarAtividade(char cargo[50], int id_atividade, char nome[50], char descricao[50], int vagas);
+int cobrarPagamento(int id_integrante, char email[50], char nome[50], char data_registro[50]);
 
 
 /**
@@ -172,6 +173,33 @@ MU_TEST(teste_atualizarAtividade){
     );
 }
 
+MU_TEST(teste_cobrarPagamento){
+    mu_assert(
+        cobrarPagamento(10, "kelvin@gmail.com", "Kelvin", "10/10/2026")==0,
+        "Erro ao cobrarPagamento"
+    );
+
+    mu_assert(
+        cobrarPagamento(0, "kelvin@gmail.com", "Kelvin", "10/10/2026")==1,
+        "Erro ao cobrarPagamento"
+    );
+
+    mu_assert(
+        cobrarPagamento(10, "k@e.com", "Kelvin", "10/10/2026")==1,
+        "Erro ao cobrarPagamento"
+    );
+
+    mu_assert(
+        cobrarPagamento(10, "kelvin@gmail.com", "", "10/10/2026")==1,
+        "Erro ao cobrarPagamento"
+    );
+
+    mu_assert(
+        cobrarPagamento(10, "kelvin@gmail.com", "Kelvin", "100/10/2026")==1,
+        "Erro ao cobrarPagamento"
+    );
+}
+
 MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_registrarAtividade);
     MU_RUN_TEST(teste_registrarIntegrante);
@@ -179,6 +207,7 @@ MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_excluirAtividade);
     MU_RUN_TEST(teste_desmatricularIntegrante);
     MU_RUN_TEST(teste_atualizarAtividade);
+    MU_RUN_TEST(teste_cobrarPagamento);
 }
 
 int main (){
