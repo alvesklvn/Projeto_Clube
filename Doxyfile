@@ -1,0 +1,15 @@
+PROJECT_NAME = "Projeto_Clube"
+
+OUTPUT_DIRECTORY = docs
+
+INPUT = main.c tests.c
+
+FILE_PATTERNS = *.c *.h
+
+RECURSIVE = YES
+
+EXTRACT_ALL = YES
+
+GENERATE_HTML = YES
+
+GENERATE_LATEX = NO

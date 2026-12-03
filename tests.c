@@ -5,6 +5,17 @@ int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vag
 int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]);
 int matricularIntegrante(int id_atividade, int id_integrante);
 
+
+/**
+ * @brief Caso de Teste Registro de Atividades
+ * @details Verifica o comportamento da função 
+ * registrarAtividades() em diversos casos, sendo eles:
+ * - Primeiro caso realizando registro como gerente e quantidade de com vagas válidas
+ * - Segundo caso realizando registro como atendente
+ * - Terceiro caso realizando registro com quantidade de vagas inválidas
+ * @return Retorno: um teste aprovado e dois testes reprovados
+ */
+
 MU_TEST(teste_registrarAtividade){
     mu_assert(
         registarAtividade("Gerente", "volei", "Aulas de volei com o professor fulano", 25)==0,
@@ -12,12 +23,12 @@ MU_TEST(teste_registrarAtividade){
     );
 
     mu_assert(
-        registarAtividade("Atendente", "volei", "Aulas de volei com o professor fulano", 25)==0,
+        registarAtividade("Atendente", "volei", "Aulas de volei com o professor fulano", 25)==1,
         "Erro no registro de atividade"
     );
 
     mu_assert(
-        registarAtividade("Gerente", "volei", "Aulas de volei com o professor fulano", 0)==0,
+        registarAtividade("Gerente", "volei", "Aulas de volei com o professor fulano", 0)==1,
         "Erro no registro de atividade"
     );
 }

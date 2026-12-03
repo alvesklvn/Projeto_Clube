@@ -1,6 +1,18 @@
 #include <stdio.h>
 #include <string.h>
 
+
+/**
+ * @brief Função de Registrar uma Atividade
+ * 
+ * @param cargo Cargo do usuário que vai registrar
+ * @param nome Nome da atividade
+ * @param descricao Descrição da atividade
+ * @param vagas Quantidade de vagas da atividade
+ * @return Retorna 0 se for permitido
+ * @return Retorna 1 se não for gerente ou
+ * @return a quantidade de vagas for invalida.
+ */
 int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vagas) {
     if (strcmp(cargo, "Gerente") != 0) {
         return 1;
