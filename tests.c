@@ -7,6 +7,7 @@ int matricularIntegrante(int id_atividade, int id_integrante);
 int excluirAtividade(char cargo[50], int id_atividade);
 int desmatricularIntegrante(int id_matricula);
 int atualizarAtividade(char cargo[50], int id_atividade, char nome[50], char descricao[50], int vagas);
+int atualizarIntegrante(int id_integrante, char nome[50], char cpf[50], char email[50], char status_pagamento[50]);
 
 
 /**
@@ -183,6 +184,38 @@ MU_TEST(teste_atualizarAtividade){
     );
 }
 
+MU_TEST(teste_atualizarIntegrante) {
+    mu_assert(
+        atualizarIntegrante(5, "Kelvin Jose", "11111111111", "kelvin.pereira@email.com", "pendente")==0,
+        "Erro ao atualizar integrante"
+    );
+
+    mu_assert(
+        atualizarIntegrante(0, "Kelvin Jose", "11111111111", "kelvin.pereira@email.com", "pendente")==1,
+        "Erro ao atualizar integrante"
+    );
+
+    mu_assert(
+        atualizarIntegrante(5, "", "11111111111", "kelvin.pereira@email.com", "pendente")==1,
+        "Erro ao atualizar integrante"
+    );
+
+    mu_assert(
+        atualizarIntegrante(5, "Kelvin Jose", "111111111112", "kelvin.pereira@email.com", "pendente")==1,
+        "Erro ao atualizar integrante"
+    );
+
+    mu_assert(
+        atualizarIntegrante(5, "Kelvin Jose", "11111111111", "k@e.com", "pendente")==1,
+        "Erro ao atualizar integrante"
+    );
+
+    mu_assert(
+        atualizarIntegrante(5, "Kelvin Jose", "11111111111", "kelvin.pereira@email.com", "aguardando")==1,
+        "Erro ao atualizar integrante"
+    );
+}
+
 MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_registrarAtividade);
     MU_RUN_TEST(teste_registrarIntegrante);
@@ -190,6 +223,7 @@ MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_excluirAtividade);
     MU_RUN_TEST(teste_desmatricularIntegrante);
     MU_RUN_TEST(teste_atualizarAtividade);
+    MU_RUN_TEST(teste_atualizarIntegrante);
 }
 
 int main (){
