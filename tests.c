@@ -5,6 +5,7 @@ int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vag
 int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]);
 int matricularIntegrante(int id_atividade, int id_integrante);
 int excluirAtividade(int id_atividade);
+int desmatricularIntegrante(int id_matricula);
 
 
 /**
@@ -101,11 +102,24 @@ MU_TEST(teste_excluirAtividade){
     );
 }
 
+MU_TEST(teste_desmatricularIntegrante){
+    mu_assert(
+        desmatricularIntegrante(25)==0,
+        "Erro na exclusão da matricula"
+    );
+
+    mu_assert(
+        desmatricularIntegrante(-5)==1,
+        "Erro na exclusão da matricula"
+    );
+}
+
 MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_registrarAtividade);
     MU_RUN_TEST(teste_registrarIntegrante);
     MU_RUN_TEST(teste_matricularIntegrante);
     MU_RUN_TEST(teste_excluirAtividade);
+    MU_RUN_TEST(teste_desmatricularIntegrante);
 }
 
 int main (){
