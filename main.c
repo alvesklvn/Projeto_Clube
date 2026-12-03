@@ -142,6 +142,22 @@ int atualizarAtividade(char cargo[50], int id_atividade, char nome[50], char des
     return 0;
 }
 
+/**
+ * @brief Função para atualizar integrantes
+ * 
+ * @param id_integrante Id do integrante
+ * @param nome Nome do integrante
+ * @param cpf Cpf do integrante
+ * @param email Email do integrante
+ * @param status_pagamento Status de pagamento do integrante
+ * @return Retorna 0 se for permitido
+ * @return Retorna 1 caso id do integrante for igual ou menor que 0
+ * @return ou nome com menos de 1 digito
+ * @return ou cpf maior ou menor que 11 digitos
+ * @return ou email menor que 8 digitos
+ * @return ou status de pagamento for diferente de pendente ou que pago
+ */
+
 int atualizarIntegrante(int id_integrante, char nome[50], char cpf[50], char email[50], char status_pagamento[50]) {
     if (id_integrante <= 0){
         return 1;
