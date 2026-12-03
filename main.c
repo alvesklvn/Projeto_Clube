@@ -75,14 +75,11 @@ int matricularIntegrante(int id_atividade, int id_integrante) {
     return 0;
 }
 
-/**
-* @brief Função para excluir atividade
-* @param id_atividade Id da atividade
-* @return Retorna 0 se for permitido
-* @return Retorna 1 caso o id da atividade for menor ou igual a 0
-*/
+int excluirAtividade(char cargo[50], int id_atividade){
+    if (strcmp(cargo, "Gerente") != 0) {
+        return 1;
+    }
 
-int excluirAtividade(int id_atividade){
     if (id_atividade <= 0){
         return 1;
     }
@@ -100,6 +97,22 @@ int excluirAtividade(int id_atividade){
 
 int desmatricularIntegrante(int id_matricula) {
     if (id_matricula <= 0){
+        return 1;
+    }
+
+    return 0;
+}
+
+int atualizarAtividade(char cargo[50], int id_atividade, char nome[50], char descricao[50], int vagas){
+    if (strcmp(cargo, "Gerente") != 0) {
+        return 1;
+    }
+
+    if (id_atividade <= 0){
+        return 1;
+    }
+
+    if (vagas <= 0){
         return 1;
     }
 

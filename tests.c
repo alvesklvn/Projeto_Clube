@@ -4,8 +4,9 @@
 int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vagas);
 int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]);
 int matricularIntegrante(int id_atividade, int id_integrante);
-int excluirAtividade(int id_atividade);
+int excluirAtividade(char cargo[50], int id_atividade);
 int desmatricularIntegrante(int id_matricula);
+int atualizarAtividade(char cargo[50], int id_atividade, char nome[50], char descricao[50], int vagas);
 
 
 /**
@@ -113,12 +114,17 @@ MU_TEST(teste_matricularIntegrante){
 
 MU_TEST(teste_excluirAtividade){
     mu_assert(
-        excluirAtividade(10)==0,
+        excluirAtividade("Gerente", 10)==0,
         "Erro na exclusão de atividade"
     );
 
     mu_assert(
-        excluirAtividade(0)==1,
+        excluirAtividade("Atendente", 10)==1,
+        "Erro na exclusão de atividade"
+    );
+
+    mu_assert(
+        excluirAtividade("Gerente", 0)==1,
         "Erro na exclusão de atividade"
     );
 }
@@ -144,12 +150,35 @@ MU_TEST(teste_desmatricularIntegrante){
     );
 }
 
+MU_TEST(teste_atualizarAtividade){
+    mu_assert(
+        atualizarAtividade("Gerente", 5, "Basquete", "Aulas de basquete com o professor cicrano", 20)==0,
+        "Erro ao atualizar atividade"
+    );
+
+    mu_assert(
+        atualizarAtividade("Atendente", 5, "Basquete", "Aulas de basquete com o professor cicrano", 20)==1,
+        "Erro ao atualizar atividade"
+    );
+
+    mu_assert(
+        atualizarAtividade("Gerente", 0, "Basquete", "Aulas de basquete com o professor cicrano", 20)==1,
+        "Erro ao atualizar atividade"
+    );
+
+    mu_assert(
+        atualizarAtividade("Gerente", 5, "Basquete", "Aulas de basquete com o professor cicrano", 0)==1,
+        "Erro ao atualizar atividade"
+    );
+}
+
 MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_registrarAtividade);
     MU_RUN_TEST(teste_registrarIntegrante);
     MU_RUN_TEST(teste_matricularIntegrante);
     MU_RUN_TEST(teste_excluirAtividade);
     MU_RUN_TEST(teste_desmatricularIntegrante);
+    MU_RUN_TEST(teste_atualizarAtividade);
 }
 
 int main (){
