@@ -60,3 +60,11 @@ int excluirAtividade(int id_atividade){
 
     return 0;
 }
+
+int desmatricularIntegrante(int id_matricula) {
+    if (id_matricula <= 0){
+        return 1;
+    }
+
+    return 0;
+}
