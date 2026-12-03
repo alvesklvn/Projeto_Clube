@@ -3,6 +3,7 @@
 
 int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vagas);
 int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]);
+int matricularIntegrante(int id_atividade, int id_integrante);
 
 MU_TEST(teste_registrarAtividade){
     mu_assert(
@@ -48,9 +49,27 @@ MU_TEST(teste_registrarIntegrante){
     );
 }
 
+MU_TEST(teste_matricularIntegrante){
+    mu_assert(
+        matricularIntegrante(3, 8)==0,
+        "Erro na matricula de integrante"
+    );
+
+    mu_assert(
+        matricularIntegrante(0, 5)==0,
+        "Erro na matrícula de integrante"
+    );
+
+    mu_assert(
+        matricularIntegrante(5, 0)==0,
+        "Erro na matrícula de integrante"
+    );
+}
+
 MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_registrarAtividade);
     MU_RUN_TEST(teste_registrarIntegrante);
+    MU_RUN_TEST(teste_matricularIntegrante);
 }
 
 int main (){
