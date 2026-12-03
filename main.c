@@ -182,6 +182,21 @@ int atualizarIntegrante(int id_integrante, char nome[50], char cpf[50], char ema
     return 0;
 }
 
+
+/**
+ * @brief Função para cobrar pagamento
+ * 
+ * @param id_integrante Id do integrante
+ * @param email Email do integrante
+ * @param nome Nome do integrante
+ * @param data_registro Data de Registro do Pagamento
+ * @return Retorna 0 se for válido
+ * @return Retorna 1 caso id do integrante menor ou igual a 0
+ * @return Retorna 1 caso email tiver menos que 8 digítos
+ * @return Retorna 1 caso nome tiver menos que 1 digíto
+ * @return Retorna 1 caso data de registro os digitos sejam menor ou maior que 10
+ */
+
 int cobrarPagamento(int id_integrante, char email[50], char nome[50], char data_registro[50]){
     if (id_integrante <= 0){
         return 1;

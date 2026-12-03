@@ -188,7 +188,7 @@ MU_TEST(teste_atualizarAtividade){
 
 /**
  * @brief Caso de teste de Atualização de Integrante
- * @details Verifica o compotamento de atualizarIntegrante()
+ * @details Verifica o comportamento de atualizarIntegrante()
  * em casos como:
  * - Primeiro Caso: Atualização com dados válidos
  * - Segundo Caso: Atualização com id do integrante inválido
@@ -231,6 +231,18 @@ MU_TEST(teste_atualizarIntegrante) {
     );
 }
 
+/**
+ * @brief Caso de Teste de Cobrança de Pagamento
+ * @details Verifica o comportamento de cobrarPagamento() 
+ * nos seguintes casos: 
+ * - Primeiro Caso: Envio com dados válidos
+ * - Segundo Caso: Envio com id do integrante inválido
+ * - Terceiro Caso: Envio com email do integrante inválido
+ * - Quarto Caso: Envio com nome do integrante inválido
+ * - Quinto Caso: Envio com data de registro do pagamento inválida
+ * @return Retorna: um teste aprovado e quatro testes reprovados
+ */
+ 
 MU_TEST(teste_cobrarPagamento){
     mu_assert(
         cobrarPagamento(5, "kelvin@gmail.com", "kelvin", "25/10/2026")==0,
