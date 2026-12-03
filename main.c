@@ -1,6 +1,18 @@
 #include <stdio.h>
 #include <string.h>
 
+
+/**
+ * @brief Função de Registrar uma Atividade
+ * 
+ * @param cargo Cargo do usuário que vai registrar
+ * @param nome Nome da atividade
+ * @param descricao Descrição da atividade
+ * @param vagas Quantidade de vagas da atividade
+ * @return Retorna 0 se for permitido
+ * @return Retorna 1 se não for gerente ou
+ * @return a quantidade de vagas for invalida.
+ */
 int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vagas) {
     if (strcmp(cargo, "Gerente") != 0) {
         return 1;
@@ -12,6 +24,20 @@ int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vag
 
     return 0;
 }
+
+/**
+ * @brief Função de Registrar um Integrante
+ * 
+ * @param nome Nome do integrante
+ * @param cpf Cpf do integrante
+ * @param email Email do integrante
+ * @param data_registro Data de registro do integrante
+ * @return Retorna 0 se for permitido
+ * @return Retorna 1 se o digito do nome for menor que 1
+ * @return ou caso cpf maior ou menor que 11 digitos
+ * @return ou email com menos de 8 digitos
+ * @return ou caso data do registro menor que 10 digitos
+ */
 
 int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]) {
     if (strlen(nome) < 1) {
@@ -43,6 +69,14 @@ int matricularIntegrante(int id_atividade, int id_integrante) {
 
 int excluirAtividade(int id_atividade){
     if (id_atividade <= 0){
+        return 1;
+    }
+
+    return 0;
+}
+
+int desmatricularIntegrante(int id_matricula) {
+    if (id_matricula <= 0){
         return 1;
     }
 

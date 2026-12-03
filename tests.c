@@ -5,6 +5,18 @@ int registarAtividade(char cargo[50], char nome[50], char descricao[50], int vag
 int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_registro[50]);
 int matricularIntegrante(int id_atividade, int id_integrante);
 int excluirAtividade(int id_atividade);
+int desmatricularIntegrante(int id_matricula);
+
+
+/**
+ * @brief Caso de Teste Registro de Atividades
+ * @details Verifica o comportamento da função 
+ * registrarAtividades() em diversos casos, sendo eles:
+ * - Primeiro caso realizando registro como gerente e quantidade de com vagas válidas
+ * - Segundo caso realizando registro como atendente
+ * - Terceiro caso realizando registro com quantidade de vagas inválidas
+ * @return Retorno: um teste aprovado e dois testes reprovados
+ */
 
 MU_TEST(teste_registrarAtividade){
     mu_assert(
@@ -22,6 +34,17 @@ MU_TEST(teste_registrarAtividade){
         "Erro no registro de atividade"
     );
 }
+
+/**
+ * @brief Caso de teste Registro de Integrantes
+ * @details Verifica o comportamento de registrarIntegrante()
+ * em diversos casos como:
+ * - Primeiro: Registro com dados válidos
+ * - Segundo Caso: Registro com nome inválido
+ * - Terceiro Caso: Registro com cpf maior que 11
+ * - Quarto Caso: Registro com email inválido
+ * - Quinto Caso: Registro com data inválido
+ */
 
 MU_TEST(teste_registrarIntegrante){
     mu_assert(
@@ -79,11 +102,24 @@ MU_TEST(teste_excluirAtividade){
     );
 }
 
+MU_TEST(teste_desmatricularIntegrante){
+    mu_assert(
+        desmatricularIntegrante(25)==0,
+        "Erro na exclusão da matricula"
+    );
+
+    mu_assert(
+        desmatricularIntegrante(-5)==1,
+        "Erro na exclusão da matricula"
+    );
+}
+
 MU_TEST_SUITE(teste_suite){
     MU_RUN_TEST(teste_registrarAtividade);
     MU_RUN_TEST(teste_registrarIntegrante);
     MU_RUN_TEST(teste_matricularIntegrante);
     MU_RUN_TEST(teste_excluirAtividade);
+    MU_RUN_TEST(teste_desmatricularIntegrante);
 }
 
 int main (){
