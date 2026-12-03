@@ -12,9 +12,9 @@ int desmatricularIntegrante(int id_matricula);
  * @brief Caso de Teste Registro de Atividades
  * @details Verifica o comportamento da função 
  * registrarAtividades() em diversos casos, sendo eles:
- * - Primeiro caso realizando registro como gerente e quantidade de com vagas válidas
- * - Segundo caso realizando registro como atendente
- * - Terceiro caso realizando registro com quantidade de vagas inválidas
+ * - Primeiro Caso: Realizando registro como gerente e quantidade de com vagas válidas
+ * - Segundo Caso: Realizando registro como atendente
+ * - Terceiro Caso: Realizando registro com quantidade de vagas inválidas
  * @return Retorno: um teste aprovado e dois testes reprovados
  */
 
@@ -39,11 +39,12 @@ MU_TEST(teste_registrarAtividade){
  * @brief Caso de teste Registro de Integrantes
  * @details Verifica o comportamento de registrarIntegrante()
  * em diversos casos como:
- * - Primeiro: Registro com dados válidos
+ * - Primeiro Caso: Registro com dados válidos
  * - Segundo Caso: Registro com nome inválido
  * - Terceiro Caso: Registro com cpf maior que 11
  * - Quarto Caso: Registro com email inválido
  * - Quinto Caso: Registro com data inválido
+ *  @return Retorno: um teste aprovado e 4 testes reprovados
  */
 
 MU_TEST(teste_registrarIntegrante){
@@ -73,6 +74,16 @@ MU_TEST(teste_registrarIntegrante){
     );
 }
 
+/**
+ * @brief Caso de teste de Matricula de Integrantes
+ * @details Verifica o comportamento de matricularIntegrante()
+ * em casos como: 
+ * - Primeiro caso: Registro com dados validos
+ * - Segundo caso: Registro com id da atividade inválida
+ * - Terceiro caso: Registro com id do integrante inválido
+ * @return Retorno: um teste aprovado e dois testes reprovados
+ */
+
 MU_TEST(teste_matricularIntegrante){
     mu_assert(
         matricularIntegrante(3, 8)==0,
@@ -90,6 +101,16 @@ MU_TEST(teste_matricularIntegrante){
     );
 }
 
+/**
+ * @brief Caso de teste de Excluir Atividade
+ * @details Verifica o comportamento de excluirAtividade()
+ * nos seguintes casos: 
+ * - Primeiro caso: Envio de dados válidos
+ * - Segundo caso: Envio de id da atividade inválido
+ * @return Retorno: um teste aprovado e um teste reprovado
+ * 
+ */
+
 MU_TEST(teste_excluirAtividade){
     mu_assert(
         excluirAtividade(10)==0,
@@ -101,6 +122,15 @@ MU_TEST(teste_excluirAtividade){
         "Erro na exclusão de atividade"
     );
 }
+
+/**
+ * @brief Caso de teste de Desmatricular Integrante
+ * @details Verifica o comportamento de desmatricularIntegrante()
+ * em casos como: 
+ * - Primeiro Caso: Envio com dados válidos
+ * - Segundo Caso: Envio com id da matricula menor que 0
+ * @return Retorna: um teste aprovado e um teste reprovado
+ */
 
 MU_TEST(teste_desmatricularIntegrante){
     mu_assert(

@@ -59,6 +59,14 @@ int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_r
     return 0;
 }
 
+/**
+* @brief Função que Matricula um Integrante
+* @param id_atividade Id da atividade
+* @param id_integrante id do integrante a ser matriculado
+* @return Retorna 0 se for permitido
+* @return Retorna 1 caso o id da atividade ou do integrante for menor ou igual que 0
+*/
+
 int matricularIntegrante(int id_atividade, int id_integrante) {
     if (id_atividade <= 0 || id_integrante <= 0) {
         return 1;
@@ -67,6 +75,13 @@ int matricularIntegrante(int id_atividade, int id_integrante) {
     return 0;
 }
 
+/**
+* @brief Função para excluir atividade
+* @param id_atividade Id da atividade
+* @return Retorna 0 se for permitido
+* @return Retorna 1 caso o id da atividade for menor ou igual a 0
+*/
+
 int excluirAtividade(int id_atividade){
     if (id_atividade <= 0){
         return 1;
@@ -74,6 +89,14 @@ int excluirAtividade(int id_atividade){
 
     return 0;
 }
+
+/**
+ * @brief Função para desmatricular integrante
+ * 
+ * @param id_matricula Id da matricula
+ * @return Retorna 0 se for permitido
+ * @return Retorna 1 caso id da matricula for igual ou menor que 0
+ */
 
 int desmatricularIntegrante(int id_matricula) {
     if (id_matricula <= 0){
