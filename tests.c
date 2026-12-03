@@ -150,6 +150,17 @@ MU_TEST(teste_desmatricularIntegrante){
     );
 }
 
+/**
+ * @brief Caso de teste de Atualizar Atividade
+ * @details Verifica o comportamento de atualizarAtividade()
+ * em casos como:
+ * - Primeiro caso: Registro com dados válidos
+ * - Segundo Caso: Registro com cargo inválido
+ * - Terceiro Caso: Registro com id da atividade inválido
+ * - Quarto caso: Registro com  vagas inválidas
+ * @return Retorna: um teste aprovado e três testes reprovados
+ */
+
 MU_TEST(teste_atualizarAtividade){
     mu_assert(
         atualizarAtividade("Gerente", 5, "Basquete", "Aulas de basquete com o professor cicrano", 20)==0,
