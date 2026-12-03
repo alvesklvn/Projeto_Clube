@@ -52,7 +52,7 @@ int registrarIntegrante(char nome[50], char cpf[50], char email[50], char data_r
         return 1;
     }
 
-    if (strlen(data_registro) < 10){
+    if (strlen(data_registro) != 10){
         return 1;
     }
 
@@ -176,6 +176,26 @@ int atualizarIntegrante(int id_integrante, char nome[50], char cpf[50], char ema
     }
 
     if(strcmp(status_pagamento, "pendente") != 0 && strcmp(status_pagamento, "pago") != 0){
+        return 1;
+    }
+
+    return 0;
+}
+
+int cobrarPagamento(int id_integrante, char email[50], char nome[50], char data_registro[50]){
+    if (id_integrante <= 0){
+        return 1;
+    }
+
+    if (strlen(email) < 8) {
+        return 1;
+    }
+
+    if (strlen(nome) < 1) {
+        return 1;
+    }
+
+    if (strlen(data_registro) != 10){
         return 1;
     }
 
