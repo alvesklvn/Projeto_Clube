@@ -34,6 +34,17 @@ MU_TEST(teste_registrarAtividade){
     );
 }
 
+/**
+ * @brief Caso de teste Registro de Integrantes
+ * @details Verifica o comportamento de registrarIntegrante()
+ * em diversos casos como:
+ * - Primeiro: Registro com dados válidos
+ * - Segundo Caso: Registro com nome inválido
+ * - Terceiro Caso: Registro com cpf maior que 11
+ * - Quarto Caso: Registro com email inválido
+ * - Quinto Caso: Registro com data inválido
+ */
+
 MU_TEST(teste_registrarIntegrante){
     mu_assert(
         registrarIntegrante("Kelvin", "11111111111", "kelvin@gmail.com", "02/12/2026")==0,
