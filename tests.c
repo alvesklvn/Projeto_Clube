@@ -184,6 +184,20 @@ MU_TEST(teste_atualizarAtividade){
     );
 }
 
+
+/**
+ * @brief Caso de teste de Atualização de Integrante
+ * @details Verifica o compotamento de atualizarIntegrante()
+ * em casos como:
+ * - Primeiro Caso: Atualização com dados válidos
+ * - Segundo Caso: Atualização com id do integrante inválido
+ * - Terceiro Caso: Atualização com nome inválido
+ * - Quarto Caso: Atualização com cpf inválido
+ * - Quinto Caso: Atualização com email inválido
+ * - Sexto Caso: Atualização com status de pagamento inválido
+ * @return Retorna: um teste aprovado e cinco testes reprovados
+ */
+
 MU_TEST(teste_atualizarIntegrante) {
     mu_assert(
         atualizarIntegrante(5, "Kelvin Jose", "11111111111", "kelvin.pereira@email.com", "pendente")==0,
