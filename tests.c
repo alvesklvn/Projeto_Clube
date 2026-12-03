@@ -42,7 +42,7 @@ MU_TEST(teste_registrarAtividade){
  * - Quarto Caso: Registro com email inválido
  * - Quinto Caso: Registro com data inválido
  */
- 
+
 MU_TEST(teste_registrarIntegrante){
     mu_assert(
         registrarIntegrante("Kelvin", "11111111111", "kelvin@gmail.com", "02/12/2026")==0,
