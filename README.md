@@ -38,6 +38,7 @@ Projeto_Clube/
 │   └── html/                   # Documentação gerada pelo Doxygen
 ├── .gitignore
 ├── Doc_Planejamento.pdf        # Documentação de planejamento estruturada em PMBOK
+├── caso_de_teste.XLSX
 ├── Doxyfile                    # Configuração da documentação
 ├── main.c                      # Implementação das funcionalidades
 ├── minunit.h                   # Biblioteca de testes
