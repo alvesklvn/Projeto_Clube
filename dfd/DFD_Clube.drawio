@@ -1,0 +1,469 @@
+<mxfile host="app.diagrams.net" pages="8">
+  <diagram id="rf1" name="RF001 - Registro de Atividade">
+    <mxGraphModel dx="2700" dy="1093" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2500" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;" value="RF001 — Registro de Atividade" vertex="1">
+          <mxGeometry height="50" width="1000" x="140" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="ellipse;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="740" width="740" x="280" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="1.1&lt;br&gt;Validar dados" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="1.2&lt;br&gt;Registrar atividade" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#444444;fontSize=16;" value="Funcionário" vertex="1">
+          <mxGeometry height="65" width="160" x="35" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="input" edge="1" parent="1" source="actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;" value="nome, descrição e vagas">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="257.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="p2" value="nome, descrição e vagas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="out" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="actor" value="Resultado do cadastro">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="677" />
+              <mxPoint x="115" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D1 — Atividades" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="w0" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.25;" target="d0" value="nome, descrição e vagas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7mMZJHMC8aB3F_cjbYp-5" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;RESULTADO DO CADASTRO = &quot;Atividade cadastrada com sucesso&quot;&lt;br&gt;&lt;br&gt;NOME = 50{LETRA}&lt;br&gt;&lt;br&gt;LETRA = [A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z]&lt;br&gt;&lt;br&gt;DESCRIÇÃO = 120{LETRA}&lt;br&gt;&lt;br&gt;VAGAS = 2{NUMERO}&lt;br&gt;&lt;br&gt;NÚMERO = [0|1|2|3|4|5|6|7|8|9]&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="300" width="800" x="1360" y="320" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rf2" name="RF002 - Matrícula de Integrante">
+    <mxGraphModel dx="2571" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2500" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;" value="RF002 — Matrícula de Integrante" vertex="1">
+          <mxGeometry height="50" width="1000" x="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="ellipse;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="740" width="740" x="280" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="2.1&lt;br&gt;Verificar vagas" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="2.2&lt;br&gt;Registrar matrícula" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#444444;fontSize=16;" value="Funcionário" vertex="1">
+          <mxGeometry height="65" width="160" x="35" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="input" edge="1" parent="1" source="actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="ID do integrante e ID da atividade">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="257.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="p2" value="ID do integrante e ID da atividade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="out" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="actor" value="Resultado da matrícula">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="677" />
+              <mxPoint x="115" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D1 — Atividades" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="r0" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.75;" value="Vagas">
+          <mxGeometry relative="1" x="-0.0187" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="760" y="225" />
+            </Array>
+            <mxPoint x="1130.0000000000005" y="225" as="sourcePoint" />
+            <mxPoint x="760" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D2 — Matrículas" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.75;entryX=0.949;entryY=0.724;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1" value="Matrículas existentes">
+          <mxGeometry relative="1" x="0.1721" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D2 — Matrículas" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="w2" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.25;" target="d2" value="ID do integrante e ID da atividade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eZ1KVoEmtywWmkXah8cd-1" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;ID do integrante = IDENTIFICADOR&lt;br&gt;&lt;br&gt;ID da atividade = IDENTIFICADOR&lt;br&gt;&lt;br&gt;IDENTIFICADOR = 3{NUMERO}&lt;br&gt;&lt;br&gt;MATRÍCULAS EXISTENTES = 2{NUMERO}&lt;br&gt;&lt;br&gt;RESULTADO DA MATRÍCULA = &quot;Matrícula cadastrada com sucesso&quot;&lt;br&gt;&lt;br&gt;VAGAS = 2{NUMERO}&lt;br&gt;&lt;br&gt;NÚMERO = [0|1|2|3|4|5|6|7|8|9]&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="300" width="800" x="1550" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rf3" name="RF003 - Exclusão de Atividade">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="2500" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;" value="RF003 — Exclusão de Atividade" vertex="1">
+          <mxGeometry height="50" width="1000" x="130" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="ellipse;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="740" width="740" x="270" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="3.1&lt;br&gt;Consultar atividade" vertex="1">
+          <mxGeometry height="105" width="240" x="520" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="3.2&lt;br&gt;Excluir atividade" vertex="1">
+          <mxGeometry height="105" width="240" x="520" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#444444;fontSize=16;" value="Funcionário" vertex="1">
+          <mxGeometry height="65" width="160" x="35" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="input" edge="1" parent="1" source="actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="ID da atividade">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="257.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p2" value="ID da atividade">
+          <mxGeometry relative="1" x="0.075" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="out" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="actor" value="Resultado da exclusão">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="677" />
+              <mxPoint x="115" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D1 — Atividades" vertex="1">
+          <mxGeometry height="60" width="290" x="1140" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="r0" edge="1" parent="1" source="d0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.003;exitY=0.333;exitDx=0;exitDy=0;exitPerimeter=0;" value="Atividade">
+          <mxGeometry relative="1" x="0.0667" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="759.9" y="210" />
+            </Array>
+            <mxPoint x="1130" y="205" as="sourcePoint" />
+            <mxPoint x="759.8638683623028" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D1 — Atividades" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="w1" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.25;" target="d1" value="ID da Atividade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n4zeVjUigkyEbD8FVuUA-1" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;ATIVIDADE = ID DA ATIVIDADE + NOME + DESCRIÇÃO + VAGAS&lt;br&gt;&lt;br&gt;ID DA ATIVIDADE = 3{NUMERO}&lt;br&gt;&lt;br&gt;NÚMERO = [0|1|2|3|4|5|6|7|8|9]&lt;br&gt;&lt;br&gt;&lt;/code&gt;&lt;code&gt;NOME = 50{LETRA}&lt;br&gt;&lt;br&gt;RESULTADO DA EXCLUSÃO = &quot;Atividade excluída com sucesso&quot;&lt;br&gt;&lt;br&gt;LETRA = [A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z]&lt;br&gt;&lt;br&gt;DESCRIÇÃO = 120{LETRA}&lt;br&gt;&lt;br&gt;VAGAS = 2{NUMERO}&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="300" width="800" x="1500" y="205" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rf4" name="RF004 - Desmatrícula de Integrante">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="2500" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;" value="RF004 — Desmatrícula de Integrante" vertex="1">
+          <mxGeometry height="50" width="1000" x="170" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="ellipse;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="740" width="740" x="280" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="4.1&lt;br&gt;Localizar matrícula" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="4.2&lt;br&gt;Desassociar integrante" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#444444;fontSize=16;" value="Funcionário" vertex="1">
+          <mxGeometry height="65" width="160" x="35" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="input" edge="1" parent="1" source="actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="ID da Matricula">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="257.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="p2" value="ID da Matrícula">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="out" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="actor" value="Resultado da desmatrícula">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="677" />
+              <mxPoint x="115" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D2 — Matrículas" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="r0" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;" target="p1" value="Matrícula">
+          <mxGeometry relative="1" x="0.1784" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="210" />
+              <mxPoint x="850" y="260" />
+            </Array>
+            <mxPoint x="1120" y="210" as="sourcePoint" />
+            <mxPoint x="735.3" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D2 — Matrículas" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="w1" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.25;" target="d1" value="ID da Matrícula&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LNBvxRUfLhKwncSVBdT1-1" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;MATRÍCULA = ID DA MATRÍCULA + ID DA ATIVIDADE + ID DO INTEGRANTE&lt;br&gt;&lt;br&gt;ID DA MATRÍCULA = IDENTIFICADOR&lt;br&gt;&lt;br&gt;ID DA ATIVIDADE = IDENTIFICADOR&lt;br&gt;&lt;br&gt;ID DO INTEGRANTE = IDENTIFUCADOR&lt;br&gt;&lt;br&gt;IDENTIFICADOR = 3{NUMERO}&lt;br&gt;&lt;br&gt;NÚMERO = [0|1|2|3|4|5|6|7|8|9]&lt;/code&gt;&lt;code&gt;&lt;br&gt;&lt;br&gt;RESULTADO DA DESMATRÍCULA = &quot;Matrícula excluída com sucesso&quot;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="300" width="800" x="1560" y="175" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rf5" name="RF005 - Atualização de Atividade">
+    <mxGraphModel dx="2458" dy="1023" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2500" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;" value="RF005 — Atualização de Atividade" vertex="1">
+          <mxGeometry height="50" width="1000" x="150" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="ellipse;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="740" width="740" x="280" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="5.1&lt;br&gt;Validar dados e vagas" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="5.2&lt;br&gt;Atualizar atividade" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#444444;fontSize=16;" value="Funcionário" vertex="1">
+          <mxGeometry height="65" width="160" x="35" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="input" edge="1" parent="1" source="actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="ID da Atividade, nome, descrição e vagas">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="257.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="p2" value="ID da Atividade, nome, descrição e vagas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="out" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="actor" value="Resultado da atualização">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="677" />
+              <mxPoint x="115" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D1 — Atividades" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="r0" edge="1" parent="1" source="d0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.75;" target="p1" value="Atividade">
+          <mxGeometry relative="1" x="0.0625" as="geometry">
+            <mxPoint x="761.42" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D2 — Matrículas" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.75;" value="Matrículas existentes">
+          <mxGeometry relative="1" x="-0.049" as="geometry">
+            <mxPoint x="770" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D1 — Atividades" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="w2" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.25;" target="d2" value="ID da Atividade, nome, descrição e vagas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HqdchtAziHq9kP3QcqsP-1" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;ATIVIDADE = ID DA ATIVIDADE + NOME + DESCRIÇÃO + VAGAS&lt;br&gt;&lt;br&gt;MATRICULAS EXISTENTES = 2{NUMERO}&lt;br&gt;&lt;br&gt;ID DA ATIVIDADE = 3{NUMERO}&lt;br&gt;&lt;br&gt;NÚMERO = [0|1|2|3|4|5|6|7|8|9]&lt;br&gt;&lt;br&gt;&lt;/code&gt;&lt;code&gt;NOME = 50{LETRA}&lt;br&gt;&lt;br&gt;RESULTADO DA ATUALIZAÇÃO = &quot;Atividade atualizada com sucesso&quot;&lt;br&gt;&lt;br&gt;LETRA = [A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z]&lt;br&gt;&lt;br&gt;DESCRIÇÃO = 120{LETRA}&lt;br&gt;&lt;br&gt;VAGAS = 2{NUMERO}&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="300" width="800" x="1550" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rf6" name="RF006 - Atualização de Integrante">
+    <mxGraphModel dx="2571" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2500" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;" value="RF006 — Atualização de Integrante" vertex="1">
+          <mxGeometry height="50" width="1000" x="150" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="ellipse;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="740" width="740" x="254" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="6.1&lt;br&gt;Localizar integrante" vertex="1">
+          <mxGeometry height="105" width="240" x="504" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="6.2&lt;br&gt;Atualizar integrante" vertex="1">
+          <mxGeometry height="105" width="240" x="504" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#444444;fontSize=16;" value="Funcionário" vertex="1">
+          <mxGeometry height="65" width="160" x="9" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="input" edge="1" parent="1" source="actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="ID do Integrante, nome, cpf, email, status pagamento">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="504" y="257.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="p2" value="ID do Integrante, nome, cpf, email, status pagamento">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="out" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="actor" value="Resultado da atualização">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="89" y="677" />
+              <mxPoint x="89" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D3 — Integrantes" vertex="1">
+          <mxGeometry height="60" width="290" x="1104" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="r0" edge="1" parent="1" source="d0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=-0.007;exitY=0.54;exitDx=0;exitDy=0;exitPerimeter=0;" value="Integrante">
+          <mxGeometry relative="1" x="0.5278" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="864" y="207.4" />
+              <mxPoint x="864" y="250" />
+            </Array>
+            <mxPoint x="1104" y="50" as="sourcePoint" />
+            <mxPoint x="744" y="250.04" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D3 — Integrantes" vertex="1">
+          <mxGeometry height="60" width="290" x="1104" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="w1" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.25;" target="d1" value="nome, cpf, email, status pagamento">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="964" y="663.1" />
+              <mxPoint x="964" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6kIVFpr7SevN75CBrYdm-1" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=23;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;INTEGRANTE = ID do integrante + NOME + CPF + EMAIL + STATUS PAGAMENTO&lt;br&gt;+ DATA_REGISTRO&lt;br&gt;&lt;br&gt;ID do integrante = 3{NUMERO}&lt;br&gt;&lt;br&gt;NOME = 50{LETRA}&lt;br&gt;&lt;br&gt;CPF = 11{NUMERO}&lt;br&gt;&lt;br&gt;EMAIL = 50{[LETRA|NUMERO|SIMBOLOS]}&lt;br&gt;&lt;br&gt;STATUS DO PAGAMENTO = [&quot;pendente&quot;|&quot;pago&quot;]&lt;br&gt;&lt;br&gt;DATA_REGISTRO = 10{[/|NUMERO]}&lt;br&gt;&lt;br&gt;SIMBOLOS = [@|_|.|-]&lt;br&gt;&lt;br&gt;MATRÍCULAS EXISTENTES = 2{NUMERO}&lt;br&gt;&lt;br&gt;RESULTADO DA ATUALIZAÇÃO = &quot;Integrante atualizado com sucesso&quot;&lt;br&gt;&lt;br&gt;NÚMERO = [0|1|2|3|4|5|6|7|8|9]&lt;/code&gt;&lt;code&gt;&lt;br&gt;&lt;br&gt;LETRA = [A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z]&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="300" width="800" x="1470" y="205" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rf7" name="RF007 - Cobrança Automática">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="2500" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;" value="RF007 — Cobrança Automática" vertex="1">
+          <mxGeometry height="50" width="1000" x="250" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="ellipse;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="740" width="740" x="280" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="7.1&lt;br&gt;Identificar cobranças vencidas" vertex="1">
+          <mxGeometry height="105" width="240" x="520" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="7.2&lt;br&gt;Registrar pendência e emitir cobrança" vertex="1">
+          <mxGeometry height="105" width="240" x="520" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="p2" value="ID do Integrante, nome, e-mail e data registro">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="recipient" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#444444;fontSize=16;" value="Integrante" vertex="1">
+          <mxGeometry height="65" width="160" x="35" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="out" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="recipient" value="E-mail de cobrança">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d0" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D3 — Integrantes" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="r0" edge="1" parent="1" source="d0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.75;" target="p1" value="ID do Integrante, nome, e-mail e data registro">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="761.4172029062311" y="276.9980105085906" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D3 — Integrantes" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="w2" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.25;" target="d2" value="Status do oagamento">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="isLSszs_Tc4pjmeK4RtJ-1" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;ID do integrante = 3{NUMERO}&lt;br&gt;&lt;br&gt;NOME = 50{LETRA}&lt;br&gt;&lt;br&gt;EMAIL = 50{[LETRA|NUMERO|SIMBOLOS]}&lt;br&gt;&lt;br&gt;STATUS DO PAGAMENTO = &quot;pendente&quot;&lt;br&gt;&lt;br&gt;DATA REGISTRO = 10{[/|NUMERO]}&lt;br&gt;&lt;br&gt;SIMBOLOS = [@|_|.|-]&lt;br&gt;&lt;br&gt;EMAIL DE COBRANÇA = &quot;A data do pagamento foi vencida e seu&lt;br&gt;status atualizado para pendente. Para reverter e ter acesso&lt;br&gt;ao clube, efetue o pagamento da mensalidade&quot;&lt;br&gt;&lt;br&gt;NÚMERO = [0|1|2|3|4|5|6|7|8|9]&lt;/code&gt;&lt;code&gt;&lt;br&gt;&lt;br&gt;LETRA = [A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z]&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="300" width="800" x="1460" y="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rf8" name="RF008 - Registro de Integrantes">
+    <mxGraphModel dx="2700" dy="1093" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2500" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;" value="RF008 — Registro de Integrantes" vertex="1">
+          <mxGeometry height="50" width="1000" x="140" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="ellipse;html=1;fillColor=none;strokeColor=#999999;dashed=1;strokeWidth=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="740" width="740" x="280" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="8.1&lt;br&gt;Validar dados" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" value="8.2&lt;br&gt;Registrar integrante" vertex="1">
+          <mxGeometry height="105" width="240" x="530" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#444444;fontSize=16;" value="Funcionário" vertex="1">
+          <mxGeometry height="65" width="160" x="35" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="input" edge="1" parent="1" source="actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="p1" value="Nome, e-mail, CPF e data de registro">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="p2" value="Nome, e-mail, CPF e data de registro">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="out" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="actor" value="Resultado do Cadastro">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="677" />
+              <mxPoint x="115" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0" parent="1" style="shape=partialRectangle;left=0;right=0;top=1;bottom=1;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#444444;fontSize=15;" value="D3 — Integrantes" vertex="1">
+          <mxGeometry height="60" width="290" x="1130" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="w0" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeColor=#444444;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.25;" target="d0" value="Dados do integrante">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jJgeLHefaymhtjbXDdT--1" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;DADOS DO INTEGRANTE = NOME + CPF + EMAIL + DATA_REGISTRO&lt;br&gt;&lt;br&gt;NOME = 50{LETRA}&lt;br&gt;&lt;br&gt;CPF = 11{NUMERO}&lt;br&gt;&lt;br&gt;EMAIL = 50{[LETRA|NUMERO|SIMBOLOS]}&lt;br&gt;&lt;br&gt;DATA REGISTRO = 10{[/|NUMERO]}&lt;br&gt;&lt;br&gt;SIMBOLOS = [@|_|.|-]&lt;br&gt;&lt;br&gt;RESULTADO DO CADASTRO = &quot;Integrante cadastrado com sucesso&quot;&lt;br&gt;&lt;br&gt;NÚMERO = [0|1|2|3|4|5|6|7|8|9]&lt;/code&gt;&lt;code&gt;&lt;br&gt;&lt;br&gt;LETRA = [A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z]&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="300" width="800" x="1460" y="160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
